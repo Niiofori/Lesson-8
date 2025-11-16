@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <P>Multiply every element in the array by 10.</P>
+    <p id="demo"></p>
+    <script>
+        var numbers= [4, 9, 16, 25];
+
+        function myFunction(num)  {
+                return num * 10;;
+        }
+        var newarray = numbers.map(myFunction);
+            document.getElementById("demo").innerHTML = newarray;
+        
+    </script>
+</body>
+</html>
